@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Placeholder foto kegiatan Ordadino">
+  <defs>
+    <style>
+      .d{font-family:Arial Black,Impact,sans-serif;font-weight:900}
+      .b{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+    </style>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#F8F9FA" opacity="0.08"/>
+    </pattern>
+    <pattern id="stripes" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <rect width="20" height="40" fill="#EF4444" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1500" fill="#23282F"/>
+  <rect width="1200" height="1500" fill="url(#stripes)"/>
+  <rect width="1200" height="1500" fill="url(#dots)"/>
+  <circle cx="980" cy="220" r="220" fill="#FACC15" opacity="0.18"/>
+  <circle cx="180" cy="1280" r="260" fill="#14B8A6" opacity="0.16"/>
+  <g transform="translate(600 620)">
+    <circle r="210" fill="#1B1F24" stroke="#F8F9FA" stroke-width="6"/>
+    <circle r="170" fill="#2C333D"/>
+    <path d="M-70 40 L-25 -20 L20 30 L70 -40 L120 50 L-120 50 Z" fill="#FACC15" opacity="0.9"/>
+    <circle cx="-35" cy="-60" r="28" fill="#EF4444"/>
+    <path d="M0 110 C-70 110 -120 150 -140 210 L140 210 C120 150 70 110 0 110 Z" fill="#14B8A6"/>
+    <path d="M0 100 C-35 100 -60 70 -60 35 C-60 -5 -35 -40 0 -40 C35 -40 60 -5 60 35 C60 70 35 100 0 100 Z" fill="#F8F9FA" opacity="0.9"/>
+  </g>
+  <text x="600" y="1040" text-anchor="middle" font-size="96" fill="#F8F9FA" class="d">FOTO KEGIATAN</text>
+  <text x="600" y="1125" text-anchor="middle" font-size="44" fill="#FACC15" class="b">GANTI DENGAN FOTO ORDADINO</text>
+  <text x="600" y="1190" text-anchor="middle" font-size="32" fill="#B8C0CC" class="b">public/images/hero.jpg (atau .svg)</text>
+  <rect x="70" y="70" width="1060" height="1360" fill="none" stroke="#F8F9FA" stroke-width="4" opacity="0.25"/>
+  <rect x="70" y="1330" width="1060" height="100" fill="#FACC15"/>
+  <text x="600" y="1395" text-anchor="middle" font-size="52" fill="#121417" class="d">ORDADINO • NOGOSARI • JAYA JAYA JAYA</text>
+</svg>
