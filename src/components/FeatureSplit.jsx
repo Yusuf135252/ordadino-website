@@ -83,7 +83,7 @@ export default function FeatureSplit() {
                     <p className="mt-2 font-display text-3xl sm:text-4xl text-ink uppercase leading-none">{sambutan.nama}</p>
                   </div>
                   <img
-                    src="/images/logo-ordadino.png"
+                    src={`${import.meta.env.BASE_URL}images/logo-ordadino.png`}
                     alt=""
                     aria-hidden="true"
                     className="h-12 w-12 object-contain"

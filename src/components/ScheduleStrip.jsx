@@ -52,7 +52,7 @@ export default function ScheduleStrip() {
 
                 <div className="media-zoom relative aspect-[4/3] overflow-hidden bg-surface">
                   <img
-                    src={item.tone === 'red' ? '/images/sumpah-pemuda.jpg' : item.tone === 'teal' ? '/images/voli.jpg' : '/images/jathilan.jpg'}
+                    src={item.tone === 'red' ? `${import.meta.env.BASE_URL}images/sumpah-pemuda.jpg` : item.tone === 'teal' ? `${import.meta.env.BASE_URL}images/voli.jpg` : `${import.meta.env.BASE_URL}images/jathilan.jpg`}
                     alt={`Dokumentasi suasana untuk ${item.judul}`}
                     loading="lazy"
                     decoding="async"

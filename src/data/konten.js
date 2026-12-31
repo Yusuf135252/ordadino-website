@@ -31,7 +31,7 @@ export const hero = {
   ctaSekunder: { label: "Kenal Pengurus", href: "#pengurus" },
   foto: {
     // Ganti file ini di public/images/ (bisa ganti hero.svg dengan foto asli, mis. hero.jpg lalu ubah src di bawah)
-    src: "/images/sumpah-pemuda.jpg",
+    src: `${import.meta.env.BASE_URL}images/sumpah-pemuda.jpg`,
     alt: "Foto kebersamaan anggota muda-mudi Ordadino Nogosari saat kegiatan bersama",
   },
   acaraTerdekat: {
@@ -59,7 +59,7 @@ export const sambutan = {
   jabatan: "Ketua Ordadino",
   foto: {
     // Ganti file ini di public/images/ (bisa ganti ketua.svg dengan foto asli, mis. ketua.jpg lalu ubah src di bawah)
-    src: "/images/mas-sidik.jpg",
+    src: `${import.meta.env.BASE_URL}images/mas-sidik.jpg`,
     alt: "Foto Sidik, Ketua Ordadino",
   },
   // Paragraf sambutan — silakan sesuaikan isi pesannya
@@ -100,25 +100,25 @@ export const agenda = [
 
 export const galeri = [
   {
-    src: "/images/sumpah-pemuda.jpg",
+    src: `${import.meta.env.BASE_URL}images/sumpah-pemuda.jpg`,
     alt: "Anggota Ordadino berkumpul bersama setelah kegiatan",
     judul: "Kumpul Bareng",
     span: "wide",
   },
   {
-    src: "/images/voli.jpg",
+    src: `${import.meta.env.BASE_URL}images/voli.jpg`,
     alt: "Kegiatan olahraga muda-mudi Nogosari di lapangan",
     judul: "Olahraga",
     span: "tall",
   },
   {
-    src: "/images/jathilan.jpg",
+    src: `${import.meta.env.BASE_URL}images/jathilan.jpg`,
     alt: "Dokumentasi kegiatan seni dan budaya Ordadino",
     judul: "Seni & Budaya",
     span: "normal",
   },
   {
-    src: "/images/sinoman.jpg",
+    src: `${import.meta.env.BASE_URL}images/sinoman.jpg`,
     alt: "Kegiatan sosial dan gotong royong pemuda Nogosari",
     judul: "Aksi Sosial",
     span: "normal",
@@ -132,7 +132,7 @@ export const showcase = {
     "Potongan momen dari lapangan, panggung, sampai kerja bareng warga. Ganti video ini dengan dokumentasi Ordadino kapan saja.",
   // Ganti dengan file lokal di public/videos/ (mis. /videos/after-movie.mp4) atau URL video.
   videoSrc: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
-  poster: "/images/sumpah-pemuda.jpg",
+  poster: `${import.meta.env.BASE_URL}images/sumpah-pemuda.jpg`,
 };
 
 export const brandGridIntro = {

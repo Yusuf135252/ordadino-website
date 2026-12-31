@@ -16,7 +16,7 @@ function Nav() {
       <nav className="page-wrap flex items-center justify-between gap-4 py-3">
         <a href="#beranda" className="flex items-center gap-3 group" aria-label="Ordadino beranda">
           <span className="flex h-10 w-10 items-center justify-center shrink-0">
-            <img src="/images/logo-ordadino.png" alt="Logo Ordadino" className="h-10 w-10 object-contain" width="40" height="40" loading="eager" decoding="async" />
+            <img src={`${import.meta.env.BASE_URL}images/logo-ordadino.png`} alt="Logo Ordadino" className="h-10 w-10 object-contain" width="40" height="40" loading="eager" decoding="async" />
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-display text-[1.6rem] tracking-[-0.03em] text-ink group-hover:text-accent transition-colors">ORDADINO</span>
@@ -80,7 +80,7 @@ function Footer() {
           <div className="lg:col-span-5">
             <div className="flex items-center gap-4">
               <span className="flex h-12 w-12 items-center justify-center shrink-0">
-                <img src="/images/logo-ordadino.png" alt="Logo Ordadino" className="h-12 w-12 object-contain" loading="lazy" width="48" height="48" />
+                <img src={`${import.meta.env.BASE_URL}images/logo-ordadino.png`} alt="Logo Ordadino" className="h-12 w-12 object-contain" loading="lazy" width="48" height="48" />
               </span>
               <div>
                 <p className="font-display text-4xl leading-[0.95] text-ink uppercase">ORDADINO</p>
